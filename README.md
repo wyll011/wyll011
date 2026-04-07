@@ -16,5 +16,5 @@
 - Sistema de Cadastro e Login em PHP
 
 ## 📫 Contato
-- LinkedIn: [(coloca aqui)](https://www.linkedin.com/in/wyllismi-aquino-88b721231/)
+- LinkedIn: https://www.linkedin.com/in/wyllismi-aquino-88b721231/
 - Email: wyllismia@gmail.com
